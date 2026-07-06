@@ -1,0 +1,11 @@
+node_modules/
+salary.db
+salary.db-wal
+salary.db-shm
+backend/test.db
+backend/test.db-wal
+backend/test.db-shm
+dist/
+.env
+.DS_Store
+*.log
